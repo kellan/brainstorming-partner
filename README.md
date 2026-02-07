@@ -2,6 +2,8 @@
 
 A Claude skill that turns Claude into a structured brainstorming partner. Instead of jumping straight to solutions, it walks through understanding your problem, exploring alternatives, and validating ideas incrementally.
 
+This probably already exists, but it was easier to build it than to search for it.
+
 ## What it does
 
 When you say things like "let's brainstorm," "I'm thinking about," or "help me design," this skill guides Claude through four phases:
